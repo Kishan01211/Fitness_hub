@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Fitness Hub</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Free Website Template" name="keywords">
+    <meta content="Free Website Template" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Flaticon Font -->
+    <link href="lib/flaticon/font/flaticon.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/style.min.css" rel="stylesheet">
+    <link href="css/diff_personal.css" rel="stylesheet">
+</head>
+
+<body class="bg-white">
+    
+    <?php require 'header.php'; ?>
+    <!-- Carousel Start -->
+    <div class="container-fluid p-0">
+        <div id="blog-carousel" class="carousel slide" data-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img class="w-100" src="img/3d-rendering-buddha-statute-sunset.jpg" alt="Image">
+                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                        <h3 class="text-primary text-capitalize m-0">Gym & Fitness Center</h3>
+                        <h2 class="display-2 m-0 mt-2 mt-md-4 text-white font-weight-bold text-capitalize">Best Gym In Town</h2>
+                        <a href="../pages/contact.php" class="btn btn-lg btn-outline-light mt-3 mt-md-5 py-md-3 px-md-5">Join Us Now</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img class="w-100" src="img/woman-sitting-yoga-pose-beach.jpg" alt="Image">
+                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                        <h3 class="text-primary text-capitalize m-0">Gym & Fitness Center</h3>
+                        <h2 class="display-2 m-0 mt-2 mt-md-4 text-white font-weight-bold text-capitalize">Get Body In Shape</h2>
+                        <a href="../pages/contact.php" class="btn btn-lg btn-outline-light mt-3 mt-md-5 py-md-3 px-md-5">Join Us Now</a>
+                    </div>
+                </div>
+            </div>
+            <a class="carousel-control-prev" href="#blog-carousel" data-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </a> 
+            <a class="carousel-control-next" href="#blog-carousel" data-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </a>
+        </div>
+    </div>
+    <!-- Carousel End -->
+
+
+    <!-- Gym Class Start -->
+    <div class="container gym-class mb-5">
+        <div class="row px-3">
+            <div class="col-md-6 p-0">
+                <div class="gym-class-box d-flex flex-column align-items-end justify-content-center bg-primary text-right text-white py-5 px-5">
+                    <i class="flaticon-six-pack"></i>
+                    <h3 class="display-4 mb-3 text-white font-weight-bold">Body Building</h3>
+                    <p>
+                        Lorem justo tempor sit aliquyam invidunt, amet vero ea dolor ipsum ut diam sit dolores, dolor
+                        sit eos sea sanctus erat lorem nonumy sanctus takimata. Kasd amet sit sadipscing at..
+                    </p>
+                    <a href="../pages/contact.php" class="btn btn-lg btn-outline-light mt-4 px-4">Join Now</a>
+                </div>
+            </div>
+            <div class="col-md-6 p-0">
+                <div class="gym-class-box d-flex flex-column align-items-start justify-content-center  bg-color text-left text-white py-5 px-5">
+                    <i class="flaticon-bodybuilding"></i>
+                    <h3 class="display-4 mb-3 text-white font-weight-bold">Muscle Building</h3>
+                    <p>
+                        Lorem justo tempor sit aliquyam invidunt, amet vero ea dolor ipsum ut diam sit dolores, dolor
+                        sit eos sea sanctus erat lorem nonumy sanctus takimata. Kasd amet sit sadipscing at..
+                    </p>
+                    <a href="../pages/contact.php" class="btn btn-lg btn-outline-light mt-4 px-4">Join Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Gym Class End -->
+
+
+    <!-- About Start -->
+    <div class="container py-5">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <img class="img-fluid mb-4 mb-lg-0" src="img/about.jpg" alt="Image">
+            </div>
+            <div class="col-lg-6">
+                <h2 class="display-4 font-weight-bold mb-4">10 Years Experience</h2>
+                <p>Labore vero lorem eos sed aliquy ipsum aliquy sed. Vero dolore dolore takima ipsum lorem rebum</p>
+                <div class="row py-2">
+                    <div class="col-sm-6">
+                        <i class="flaticon-barbell display-2 text-primary"></i>
+                        <h4 class="font-weight-bold">Certified GYM Center</h4>
+                        <p>Ipsum sanctu dolor ipsum dolore sit et kasd duo</p>
+                    </div>
+                    <div class="col-sm-6">
+                        <i class="flaticon-medal display-2 text-primary"></i>
+                        <h4 class="font-weight-bold">Award Winning</h4>
+                        <p>Ipsum sanctu dolor ipsum dolore sit et kasd duo</p>
+                    </div>
+                </div>
+                <a href="" class="btn btn-lg px-4 btn-outline-primary">Learn More</a>
+            </div>
+        </div>
+    </div>
+    <!-- About End -->
+
+
+    <!-- Features Start -->
+    <div class="container-fluid my-5">
+        <div class="row">
+            <div class="col-lg-4 p-0">
+                <div class="d-flex align-items-center bg-secondary text-black px-5" style="min-height: 300px;">
+                    <i class="flaticon-training display-3 text-primary mr-3"></i>
+                    <div class="text-black">
+                        <h2 class="text-white mb-3">Progression</h2>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed eu suscipit orci velit id libero
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 p-0">
+                <div class="d-flex align-items-center bg-primary  px-5" style="min-height: 300px;">
+                    <i class="flaticon-weightlifting display-3 text-secondary mr-3"></i>
+                    <div class="">
+                        <h2 class="text-white mb-3">Workout</h2>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed eu suscipit orci velit id libero
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 p-0">
+                <div class="d-flex align-items-center bg-secondary text-black px-5" style="min-height: 300px;">
+                    <i class="flaticon-treadmill display-3 text-primary mr-3"></i>
+                    <div class="text-black">
+                        <h2 class="text-white mb-3">Nutrition</h2>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed eu suscipit orci velit id libero
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Features End -->
+
+    <!-- GYM Feature Start -->
+    <div class="container feature pt-5">
+        <div class="d-flex flex-column text-center mb-5">
+            <h4 class="text-primary font-weight-bold">Why Choose Us?</h4>
+            <h4 class="display-4 font-weight-bold">Benifits of Joining Our GYM</h4>
+        </div>
+        <div class="row">
+            <div class="col-md-6 mb-5">
+                <div class="row align-items-center">
+                    <div class="full-row-sm-5">
+                        <img class="img-fluid mb-3 mb-sm-2" src="img/feature-1.jpg" alt="Image" style="width:500px;height: 320px; padding: 10px 20px; margin-left: 10px;">
+                        <i class="flaticon-barbell"></i>
+                        
+                    </div>
+                    <div class="col-sm-7">
+                        <h4 class="font-weight-bold">Videos Instruction</h4>
+                        <p>Welcome to our gym video instruction! Join us as we sculpt and strengthen in 5 easy steps. Step 1: Warm up with dynamic stretches to prepare your body. Step 2: Choose your workout equipment wisely. Step 3: Follow our expert demonstrations for each exercise. Step 4: Focus on proper form and breathing throughout. Step 5: Cool down with static stretches to prevent injury. Whether you're a beginner or a seasoned gym-goer, we've got you covered. Let's ignite those muscles and achieve your fitness goals together! Hit play and let's make gains!"
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-5">
+                <div class="row align-items-center">
+                    <div class="full-row-sm-5">
+                        <img class="img-fluid mb-3 mb-sm-0" src="img/feature-2.jpg" alt="Image" style="width:500px; height: 320px;padding: 10px 20px; margin-left: 10px;">
+                        <i class="flaticon-training"></i>
+                    </div>
+                    <div class="col-sm-7">
+                        <h4 class="font-weight-bold">Training Calendar</h4>
+                        <p>"Welcome to our gym's Training Calendar! This month, we're dedicated to helping you reach your fitness goals with a balanced and effective program. Mondays and Wednesdays focus on strength training, targeting major muscle groups with compound exercises. Tuesdays and Thursdays are for cardio, whether it's running, cycling, or high-intensity interval training (HIIT). Fridays are dedicated to flexibility and mobility work, including yoga or Pilates. Saturdays offer a mix of functional training and circuit workouts to keep things dynamic. Sundays are for active recovery, with options for light cardio or restorative activities. Get ready to transform your body and elevate your fitness journey!"
+
+
+</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-5">
+                <div class="row align-items-center">
+                    <div class="full-row-sm-5">
+                        <img class="img-fluid mb-3 mb-sm-0" src="img/team-4.jpg" alt="Image" style="width:500px; height: 320px;padding: 10px 20px; margin-left: 10px;">
+                        <i class="flaticon-trends"></i>
+                    </div>
+                    <div class="col-sm-7">
+                        <h4 class="font-weight-bold">Free Website Support</h4>
+                        <p>our gym's Free Website Support! We're here to assist you every step of the way on your fitness journey. Our website offers a wealth of resources, including workout routines, nutrition tips, and expert advice. Need help navigating the site? Our user-friendly interface and comprehensive FAQs make finding what you need a breeze. Have a specific question or concern? Reach out to our dedicated support team through live chat or email, available 24/7. Whether you're a beginner or a seasoned gym-goer, we're committed to helping you achieve your fitness goals. Explore our website today and let's make progress together!"
+
+
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-5">
+                <div class="row align-items-center">
+                    <div class="full-row-sm-5">
+                        <img class="img-fluid mb-3 mb-sm-0" src="img/feature-4.jpg" alt="Image" style="width:500px; height: 320px;padding: 10px 20px; margin-left: 10px;">
+                        <i class="flaticon-support"></i>
+                    </div>
+                    <div class="col-sm-7">
+                        <h4 class="font-weight-bold">Community Support</h4>
+                        <p>Gyms benefit from community support in various ways, such as sponsorship for equipment, volunteer coaching, organizing fitness events, promoting health initiatives, and providing discounted memberships for local residents. Community backing fosters inclusivity, encourages participation, and strengthens the gym's presence within the neighborhood. It bolsters morale, attracts new members, and sustains a thriving fitness culture. Whether through partnerships with schools, businesses, or local authorities, this collaborative support system enhances access to wellness resources and promotes a healthier lifestyle for all members of the community.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- GYM Feature End -->
+
+
+    <!-- Subscribe Start -->
+    <div class="subscribe container-fluid my-5 py-5 text-center">
+        <h4 class="display-4 text-white font-weight-bold mt-5 mb-3">Subscribe Our Newsletter</h4>
+        <p class="text-white mb-4">Subscribe and get Our latest article in your inbox</p>
+        <form class="form-inline justify-content-center mb-5">
+            <div class="input-group">
+                <input type="text" class="form-control-lg" placeholder="Your Email">
+                <div class="input-group-append">
+                    <button class="btn btn-primary" type="submit">Subscribe</button>
+                </div>
+            </div>
+        </form>
+    </div>
+    <!-- Subscribe End -->
+
+
+    <!-- Class Timetable Start -->
+    <div class="container gym-feature py-5 ">
+        <div class="d-flex flex-column text-center mb-5">
+            <h4 class="text-primary font-weight-bold">Class Timetable</h4>
+            <h4 class="display-4 font-weight-bold">Working Hours and Class Time</h4>
+        </div>
+        <div class="tab-class">
+            <ul class="nav nav-pills justify-content-center mb-4">
+                <li class="nav-item">
+                    <a class="nav-link active" data-toggle="pill" href="#class-all">All Classes</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" data-toggle="pill" href="#class-cardio">Cardio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" data-toggle="pill" href="#class-crossfit">Crossfit</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" data-toggle="pill" href="#class-powerlifting">Powerlifting</a>
+                </li>
+            </ul>
+            <div class="tab-content">
+                <div id="class-all" class="container tab-pane p-0 active">
+                    <div class="table-responsive">
+                        <table class="table table-bordered table-lg m-0">
+                            <thead class="bg-secondary text-black text-center">
+                                <tr>
+                                    <th>Time</th>
+                                    <th>Monday</th>
+                                    <th>Tuesday</th>
+                                    <th>Wednesday</th>
+                                    <th>Thursday</th>
+                                    <th>Friday</th>
+                                    <th>Saturday</th>
+                                    <th>Sunday</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-center ">
+                                <tr>
+                                    <th class="bg-secondary text-black align-middle">6.00am - 8.00am</th>
+                                    <td><h5>Cardio</h5>Abhishek Rana</td>
+                                    <td></td>
+                                    <td><h5>Crossfit</h5>Smeet Makwana</td>
+                                    <td></td>
+                                    <td><h5>Power Lifting</h5>Jainil Simiraya</td>
+                                    <td></td>
+                                    <td><h5>Cardio</h5>Abhishek Rana</td>
+                                </tr>
+                                <tr>
+                                    <th class="bg-secondary text-black align-middle">10.00am - 12.00am</th>
+                                    <td></td>
+                                    <td><h5>Power Lifting</h5>Jainil Simiraya</td>
+                                    <td></td>
+                                    <td><h5>Cardio</h5>Abhishek Rana</td>
+                                    <td></td>
+                                    <td><h5>Crossfit</h5>Smeet Makwana</td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <th class="bg-secondary text-black align-middle">5.00pm - 7.00pm</th>
+                                    <td><h5>Crossfit</h5>Smeet Makwana</td>
+                                    <td></td>
+                                    <td><h5>Power Lifting</h5>Jainil Simiraya</td>
+                                    <td></td>
+                                    <td><h5>Cardio</h5>Abhishek Rana</td>
+                                    <td></td>
+                                    <td><h5>Crossfit</h5>Smeet Makwana</td>
+                                </tr>
+                                <tr>
+                                    <th class="bg-secondary text-black align-middle">7.00pm - 9.00pm</th>
+                                    <td></td>
+                                    <td><h5>Cardio</h5>Abhishek Rana</td>
+                                    <td></td>
+                                    <td><h5>Crossfit</h5>Smeet Makwana</td>
+                                    <td></td>
+                                    <td><h5>Power Lifting</h5>Jainil Simiraya</td>
+                                    <td></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div id="class-cardio" class="container tab-pane fade p-0">
+                    <div class="table-responsive">
+                        <table class="table table-bordered table-lg m-0">
+                            <thead class="bg-secondary text-black text-center">
+                                <tr>
+                                    <th>Time</th>
+                                    <th>Monday</th>
+                                    <th>Tuesday</th>
+                                    <th>Wednesday</th>
+                                    <th>Thursday</th>
+                                    <th>Friday</th>
+                                    <th>Saturday</th>
+                                    <th>Sunday</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-center">
+                                <tr>
+                                    <th class="bg-secondary text-black align-middle">6.00am - 8.00am</th>
+                                    <td class="bg-primary text-black"><h5 class="text-white">Cardio</h5>Abhishek Rana</td>
+                                    <td></td>
+                                    <td><h5>Crossfit</h5>Smeet Makwana</td>
+                                    <td></td>
+                                    <td><h5>Power Lifting</h5>Jainil Simiraya</td>
+                                    <td></td>
+                                    <td class="bg-primary text-black"><h5 class="text-white">Cardio</h5>Abhishek Rana</td>
+                                </tr>
+                                <tr>
+                                    <th class="bg-secondary text-black align-middle">10.00am - 12.00am</th>
+                                    <td></td>
+                                    <td><h5>Power Lifting</h5>Jainil Simiraya</td>
+                                    <td></td>
+                                    <td class="bg-primary text-black"><h5 class="text-white">Cardio</h5>Abhishek Rana</td>
+                                    <td></td>
+                                    <td><h5>Crossfit</h5>Smeet Makwana</td>
+                                    <td></td> 
+                                </tr>
+                                <tr>
+                                    <th class="bg-secondary text-black align-middle">5.00pm - 7.00pm</th>
+                                    <td><h5>Crossfit</h5>Smeet Makwana</td>
+                                    <td></td>
+                                    <td><h5>Power Lifting</h5>Jainil Simiraya</td>
+                                    <td></td>
+                                    <td class="bg-primary text-black"><h5 class="text-white">Cardio</h5>Abhishek Rana</td>
+                                    <td></td>
+                                    <td><h5>Crossfit</h5>Smeet Makwana</td>
+                                </tr>
+                                <tr>
+                                    <th class="bg-secondary text-black align-middle">7.00pm - 9.00pm</th>
+                                    <td></td>
+                                    <td class="bg-primary text-black"><h5 class="text-white">Cardio</h5>Abhishek Rana</td>
+                                    <td></td>
+                                    <td><h5>Crossfit</h5>Smeet Makwana</td>
+                                    <td></td>
+                                    <td><h5>Power Lifting</h5>Jainil Simiraya</td>
+                                    <td></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div id="class-crossfit" class="container tab-pane fade p-0">
+                    <div class="table-responsive">
+                        <table class="table table-bordered table-lg m-0">
+                            <thead class="bg-secondary text-black text-center">
+                                <tr>
+                                    <th>Time</th>
+                                    <th>Monday</th>
+                                    <th>Tuesday</th>
+                                    <th>Wednesday</th>
+                                    <th>Thursday</th>
+                                    <th>Friday</th>
+                                    <th>Saturday</th>
+                                    <th>Sunday</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-center">
+                                <tr>
+                                    <th class="bg-secondary text-black align-middle">6.00am - 8.00am</th>
+                                    <td><h5>Cardio</h5>Abhishek Rana</td>
+                                    <td></td>
+                                    <td class="bg-primary text-black"><h5 class="text-white">Crossfit</h5>Smeet Makwana</td>
+                                    <td></td>
+                                    <td><h5>Power Lifting</h5>Jainil Simiraya</td>
+                                    <td></td>
+                                    <td><h5>Cardio</h5>Abhishek Rana</td>
+                                </tr>
+                                <tr>
+                                    <th class="bg-secondary text-black align-middle">10.00am - 12.00am</th>
+                                    <td></td>
+                                    <td><h5>Power Lifting</h5>Jainil Simiraya</td>
+                                    <td></td>
+                                    <td><h5>Cardio</h5>Abhishek Rana</td>
+                                    <td></td>
+                                    <td class="bg-primary text-black"><h5 class="text-white">Crossfit</h5>Smeet Makwana</td>
+                                    <td></td> 
+                                </tr>
+                                <tr>
+                                    <th class="bg-secondary text-black align-middle">5.00pm - 7.00pm</th>
+                                    <td class="bg-primary text-black"><h5 class="text-white">Crossfit</h5>Smeet Makwana</td>
+                                    <td></td>
+                                    <td><h5>Power Lifting</h5>Jainil Simiraya</td>
+                                    <td></td>
+                                    <td><h5>Cardio</h5>Abhishek Rana</td>
+                                    <td></td>
+                                    <td class="bg-primary text-black"><h5 class="text-white">Crossfit</h5>Smeet Makwana</td>
+                                </tr>
+                                <tr>
+                                    <th class="bg-secondary text-black align-middle">7.00pm - 9.00pm</th>
+                                    <td></td>
+                                    <td><h5>Cardio</h5>Abhishek Rana</td>
+                                    <td></td>
+                                    <td class="bg-primary text-black"><h5 class="text-white">Crossfit</h5>Smeet Makwana</td>
+                                    <td></td>
+                                    <td><h5>Power Lifting</h5>Jainil Simiraya</td>
+                                    <td></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div id="class-powerlifting" class="container tab-pane fade p-0">
+                    <div class="table-responsive">
+                        <table class="table table-bordered table-lg m-0">
+                            <thead class="bg-secondary text-b text-black text-center">
+                                <tr>
+                                    <th>Time</th>
+                                    <th>Monday</th>
+                                    <th>Tuesday</th>
+                                    <th>Wednesday</th>
+                                    <th>Thursday</th>
+                                    <th>Friday</th>
+                                    <th>Saturday</th>
+                                    <th>Sunday</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-center">
+                                <tr>
+                                    <th class="bg-secondary  text-black align-middle">6.00am - 8.00am</th>
+                                    <td><h5>Cardio</h5>Abhishek Rana</td>
+                                    <td></td>
+                                    <td><h5>Crossfit</h5>Smeet Makwana</td>
+                                    <td></td>
+                                    <td class="bg-primary text-black"><h5 class="text-white">Power Lifting</h5>Jainil Simiraya</td>
+                                    <td></td>
+                                    <td><h5>Cardio</h5>Abhishek Rana</td>
+                                </tr>
+                                <tr>
+                                    <th class="bg-secondary text-black align-middle">10.00am - 12.00am</th>
+                                    <td></td>
+                                    <td class="bg-primary text-black"><h5 class="text-white">Power Lifting</h5>Jainil Simiraya</td>
+                                    <td></td>
+                                    <td><h5>Cardio</h5>Abhishek Rana</td>
+                                    <td></td>
+                                    <td><h5>Crossfit</h5>Smeet Makwana</td>
+                                    <td></td> 
+                                </tr>
+                                <tr>
+                                    <th class="bg-secondary text-black align-middle">5.00pm - 7.00pm</th>
+                                    <td><h5>Crossfit</h5>Smeet Makwana</td>
+                                    <td></td>
+                                    <td class="bg-primary text-black"><h5 class="text-white">Power Lifting</h5>Jainil Simiraya</td>
+                                    <td></td>
+                                    <td><h5>Cardio</h5>Abhishek Rana</td>
+                                    <td></td>
+                                    <td><h5>Crossfit</h5>Smeet Makwana</td>
+                                </tr>
+                                <tr>
+                                    <th class="bg-secondary text-black align-middle">7.00pm - 9.00pm</th>
+                                    <td></td>
+                                    <td><h5>Cardio</h5>Abhishek Rana</td>
+                                    <td></td>
+                                    <td><h5>Crossfit</h5>Smeet Makwana</td>
+                                    <td></td>
+                                    <td class="bg-primary text-black"><h5 class="text-white">Power Lifting</h5>Jainil Simiraya</td>
+                                    <td></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Class Timetable End -->
+
+
+
+
+    <!-- Testimonial Start -->
+    <div class="container-fluid position-relative testimonial my-5">
+        <div class="container">
+            <div class="row px-3 align-items-center">
+                <div class="col-md-6 bg-secondary">
+                    <div class="d-flex align-items-center px-3" style="min-height: 450px;">
+                        <div id="carouselId" class="carousel slide" data-ride="carousel">
+                            <ol class="carousel-indicators">
+                                <li data-target="#carouselId" data-slide-to="0" class="active"></li>
+                                <li data-target="#carouselId" data-slide-to="1"></li>
+                                <li data-target="#carouselId" data-slide-to="2"></li>
+                            </ol>
+                            <div class="carousel-inner" role="listbox">
+                                <div class="carousel-item active">
+                                    <div class="d-flex align-items-center mb-4 text-black">
+                                        <img width="80" height="80" class="rounded-circle bg-dark p-2" src="img/testimonial-1.jpg" alt="Image">
+                                        <div class="pl-4">
+                                            <h4 class="text-primary">Client Name</h4>
+                                            <p class="m-0">Profession</p>
+                                        </div>
+                                    </div>
+                                    <div class="testimonial-text position-relative border bg-dark text-black mb-5 p-4">
+                                        Sed ea amet kasd elitr stet nonumy, stet rebum et ipsum est duo elitr eirmod clita lorem. Dolores tempor voluptua ipsum sanctus clita
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="d-flex align-items-center mb-4 text-black">
+                                        <img width="80" height="80" class="rounded-circle bg-dark p-2" src="img/testimonial-2.jpg" alt="Image">
+                                        <div class="pl-4">
+                                            <h4 class="text-primary">Client Name</h4>
+                                            <p class="m-0">Profession</p>
+                                        </div>
+                                    </div>
+                                    <div class="testimonial-text position-relative border bg-dark text-black mb-5 p-4">
+                                        Sed ea amet kasd elitr stet nonumy, stet rebum et ipsum est duo elitr eirmod clita lorem. Dolores tempor voluptua ipsum sanctus clita
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="d-flex align-items-center mb-4 text-black">
+                                        <img width="80" height="80" class="rounded-circle bg-dark p-2" src="img/testimonial-3.jpg" alt="Image">
+                                        <div class="pl-4">
+                                            <h4 class="text-primary">Client Name</h4>
+                                            <p class="m-0">Profession</p>
+                                        </div>
+                                    </div>
+                                    <div class="testimonial-text position-relative border bg-dark text-black mb-5 p-4">
+                                        Sed ea amet kasd elitr stet nonumy, stet rebum et ipsum est duo elitr eirmod clita lorem. Dolores tempor voluptua ipsum sanctus clita
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="pl-md-3 d-none d-md-block">
+                        <h4 class="text-primary">Testimonial</h4>
+                        <h4 class="display-4 mb-4 text-white font-weight-bold">What Our Clients Say?</h4>
+                        <p class="m-0 text-white">Vero elitr lorem magna justo magna justo at justo est ipsum sed clita lorem dolor ipsum sed. Lorem sea lorem vero. Sanct dolor clita clita rebum kasd magna erat diam</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Testimonial End -->
+
+
+    <!-- Blog Start -->
+    <div class="container pt-5">
+        <div class="d-flex flex-column text-center mb-5">
+            <h4 class="text-primary font-weight-bold">Our Blog</h4>
+            <h4 class="display-4 font-weight-bold">Latest Article From Blog</h4>
+        </div>
+        <div class="row">
+            <div class="col-lg-6 mb-5 blog-item">
+                <img class="img-fluid mb-4" src="img/blog-1.jpg" alt="Image">
+                <div class="d-flex align-items-center mb-4">
+                    <div class="d-flex flex-column align-items-center justify-content-center rounded-circle bg-primary text-white" style="width: 80px; height: 80px;">
+                        <small>01</small>
+                        <strong class="text-uppercase m-0 text-white">Jan</strong>
+                        <small>2045</small>
+                    </div>
+                    <div class="pl-3">
+                        <h3 class="font-weight-bold">Lorem ipsum dolor sit amet</h3>
+                        <div class="d-flex">
+                            <small class="mr-2 text-muted"><i class="fa fa-user"></i> Admin</small>
+                            <small class="mr-2 text-muted"><i class="fa fa-folder"></i> Web Design</small>
+                            <small class="mr-2 text-muted"><i class="fa fa-comments"></i> 15 Comments</small>
+                        </div>
+                    </div>
+                </div>
+                <p>Eos kasd et sea labore. Et sed amet magna elitr amet, stet et amet erat nonumy labore lorem ut eos, sed ut at tempor diam no. Kasd sit ea amet lorem et sea, ipsum sed dolor dolores sed dolore eirmod vero dolor sed kasd accusam</p>
+                <a class="btn btn-outline-primary mt-2 px-3" href="">Read More <i class="fa fa-angle-right"></i></a>
+            </div>
+            <div class="col-lg-6 mb-5 blog-item">
+                <img class="img-fluid mb-4" src="img/blog-2.jpg" alt="Image">
+                <div class="d-flex align-items-center mb-4">
+                    <div class="d-flex flex-column align-items-center justify-content-center rounded-circle bg-primary text-white" style="width: 80px; height: 80px;">
+                        <small>01</small>
+                        <strong class="text-uppercase m-0 text-white">Jan</strong>
+                        <small>2045</small>
+                    </div>
+                    <div class="pl-3">
+                        <h3 class="font-weight-bold">Lorem ipsum dolor sit amet</h3>
+                        <div class="d-flex">
+                            <small class="mr-2 text-muted"><i class="fa fa-user"></i> Admin</small>
+                            <small class="mr-2 text-muted"><i class="fa fa-folder"></i> Web Design</small>
+                            <small class="mr-2 text-muted"><i class="fa fa-comments"></i> 15 Comments</small>
+                        </div>
+                    </div>
+                </div>
+                <p>Eos kasd et sea labore. Et sed amet magna elitr amet, stet et amet erat nonumy labore lorem ut eos, sed ut at tempor diam no. Kasd sit ea amet lorem et sea, ipsum sed dolor dolores sed dolore eirmod vero dolor sed kasd accusam</p>
+                <a class="btn btn-outline-primary mt-2 px-3" href="">Read More <i class="fa fa-angle-right"></i></a>
+            </div>
+        </div>
+    </div>
+    <!-- Blog End -->
+
+    <!-- footer Detail Start -->
+        <?php require 'footer.php'; ?>
+    <!-- footer Detail End -->
+</body>
+
+</html> 
